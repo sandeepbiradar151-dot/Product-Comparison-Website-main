@@ -1,0 +1,10 @@
+flask
+flask-cors
+selenium
+transformers
+torch
+google-generativeai
+python-dotenv
+
+
+
